@@ -812,17 +812,18 @@ body.dark-theme .nav-links .nav-button {
 
 /* 15. TABLET RESPONSIVENESS */
 
+/* 15. TABLET RESPONSIVENESS */
+
 @media (max-width: 900px) {
 
     .dashboard {
         grid-template-columns: 1fr;
     }
 
-    .hero-inner .hero-front {
-    border-radius: 40px;
-    overflow: hidden;
-    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
-}
+    .hero-inner {
+        flex-direction: column;
+        min-height: 0;
+    }
 
     .hero-text {
         flex: none;
@@ -835,13 +836,9 @@ body.dark-theme .nav-links .nav-button {
     }
 
     .hero-front {
-    flex: 0 1 44%;
-    width: 100%;
-    max-width: 440px;
-    height: auto;
-    border-radius: 28px;
-    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
-}
+        flex: none;
+        max-width: 340px;
+    }
 }
 
 
